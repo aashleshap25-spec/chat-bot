@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ChatApp 💬
 
 A full-stack real-time chat application with sentiment analysis.
@@ -74,3 +75,7 @@ JWT_SECRET=your_secret_here
 AI_SERVICE_URL=http://localhost:8000
 CLIENT_URL=http://localhost:5173
 ```
+=======
+# chat-bot
+A real-time chat application with AI sentiment analysis that enables seamless user communication while detecting message emotions. Built with React (Vite) for frontend, Node.js + Express + Socket.io for backend, MongoDB for data storage, and Python for sentiment analysis.
+>>>>>>> 07e59e82268c01c2dad72ade96a41903db5f2af6
